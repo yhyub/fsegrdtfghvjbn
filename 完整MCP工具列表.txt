@@ -1,0 +1,123 @@
+# 统一MCP工具 (Unified MCP Tool) - 完整工具列表
+
+## 1. 根目录主要MCP工具
+
+### 1.1 Python文件
+- perfect_mcp_tool.py - 完美MCP工具 - Coze和豆包API集成 (v4.0.0)
+- unified_mcp_main.py - 完美MCP工具（终极完美版） (v5.0.0)
+- perfect_mcp_tool_v2.py - 完美MCP工具第二版本
+
+### 1.2 配置文件
+- unified_mcp.json - 统一MCP工具配置
+- unified_mcp_server_config.json - 统一MCP服务器配置
+
+## 2. Integrated_MCP_Tools目录
+
+### 2.1 主要工具
+- ULTIMATE_INTEGRATED_MCP.js - 终极集成MCP服务器
+- INTEGRATED_TOOLS_GUIDE.md - 集成工具指南
+
+### 2.2 Coze_API_Docs_MCP
+- config.py - 配置文件
+- coze_api_docs.py - Coze API文档功能
+- mcp_server.py - MCP服务器
+
+### 2.3 DeepSeek_MCP_Tool
+- 完整的MCP服务器配置 server.js - DeepSeek MCP服务器
+- UVX 配置deepseek_mcp.py - UVX配置
+
+### 2.4 OmniMCP_HyperFactory_Ultimate
+- omnimcp-ultimate-monolith.js - 完整单体工具代码
+- OmniMCP HyperFactory Ultimate Monolith.yaml - YAML配置
+
+## 3. MCP_Projects目录
+
+### 3.1 PerfectMCPTool
+- mcp_server.py - MCP服务器
+- start_mcp.cmd - 启动脚本
+
+## 4. SuperMCP目录
+
+### 4.1 核心文件
+- main.py - SuperMCP主程序
+- super_mcp_unified.py - 统一SuperMCP程序
+- start_super_mcp.cmd - 启动脚本
+
+### 4.2 功能模块
+- core/config.py - 配置文件
+- core/mcp_server.py - MCP服务器
+- modules/coze_doubao_integrated.py - Coze和豆包集成
+- modules/deepseek.py - DeepSeek功能
+
+## 5. 功能分类
+
+### 5.1 核心MCP服务器
+- perfect_mcp_tool.py
+- unified_mcp_main.py
+- ULTIMATE_INTEGRATED_MCP.js
+- SuperMCP系列
+
+### 5.2 Coze集成工具
+- Coze_API_Docs_MCP
+- coze_doubao_integrated.py
+
+### 5.3 浏览器自动化工具
+- 基于Chrome MCP Server的浏览器自动化
+
+### 5.4 DeepSeek相关工具
+- DeepSeek文件处理工具
+- DeepSeek MCP Tool
+
+### 5.5 转换工具
+- 文件夹转MCP工具
+- 网页转MCP工具
+- API转MCP工具
+
+## 6. 工具使用建议
+
+- **入门使用**: perfect_mcp_tool.py, unified_mcp_main.py
+- **高级功能**: ULTIMATE_INTEGRATED_MCP.js
+- **模块化使用**: SuperMCP系列
+- **浏览器自动化**: DeepSeek_MCP_Tool
+- **Coze集成**: Coze_API_Docs_MCP
+
+## 7. 详细功能列表
+
+### 7.1 浏览器自动化工具
+- browser_launch - 启动浏览器
+- browser_navigate - 导航URL
+- browser_click - 点击元素
+- browser_get_text - 获取文本
+- browser_screenshot - 截图
+- browser_evaluate - 执行JavaScript
+
+### 7.2 Coze平台工具
+- coze_login - 登录Coze
+- coze_get_plugins_list - 获取插件列表
+- coze_export_plugin - 导出插件
+- coze_export_workflow - 导出工作流
+- coze_open_all_plugins - 打开所有插件
+- coze_full_automation - 完整自动化
+
+### 7.3 DeepSeek文件处理
+- process_deepseek_files - 处理DeepSeek文件
+- extract_deepseek_zip - 提取ZIP文件
+- batch_process_deepseek_files - 批量处理文件
+
+### 7.4 转换工具
+- convert_folder_to_mcp - 文件夹转MCP
+- convert_web_to_mcp - 网页转MCP
+- convert_api_to_mcp - API转MCP
+
+### 7.5 先调用后转换工作流
+- call_then_convert_all - 完整工作流
+- call_specific_source - 调用特定资源
+
+### 7.6 高级功能
+- crawl_website - 抓取网站
+- generate_mcp_config - 生成MCP配置
+- create_unified_mcp_tool - 创建统一MCP工具
+
+---
+
+*生成时间: 2025-12-24*

@@ -1,0 +1,800 @@
+{
+  "name": "OmniMCP-HyperFactory-Ultimate-Monolith",
+  "version": "8.0.0",
+  "description": "OmniMCP HyperFactory Ultimate Monolith - 完整统一MCP工具集",
+  "author": "Unified MCP Team",
+  "license": "MIT",
+  "architecture": {
+    "name": "omnimcp_unified_architecture",
+    "version": "1.0.0",
+    "layers": {
+      "core": ["通信总线", "安全引擎", "配置管理"],
+      "tools": [
+        "coze_integration",
+        "doubao_integration",
+        "deepseek_integration",
+        "file_operations",
+        "memory_optimization",
+        "storage_optimization",
+        "batch_processing",
+        "config_management",
+        "duplicate_file_finder",
+        "file_classifier"
+      ],
+      "interfaces": ["CLI", "Web API", "MCP Server", "Trae CN集成"],
+      "storage": ["调用缓存", "学习数据库", "分析结果"]
+    },
+    "communication": {
+      "protocol": "event_bus",
+      "message_types": [
+        "system_start",
+        "system_stop",
+        "error",
+        "coze_integration_request",
+        "coze_integration_response",
+        "coze_integration_error",
+        "doubao_integration_request",
+        "doubao_integration_response",
+        "doubao_integration_error",
+        "deepseek_integration_request",
+        "deepseek_integration_response",
+        "deepseek_integration_error",
+        "file_operations_request",
+        "file_operations_response",
+        "file_operations_error",
+        "memory_optimization_request",
+        "memory_optimization_response",
+        "memory_optimization_error",
+        "storage_optimization_request",
+        "storage_optimization_response",
+        "storage_optimization_error",
+        "batch_processing_request",
+        "batch_processing_response",
+        "batch_processing_error",
+        "config_management_request",
+        "config_management_response",
+        "config_management_error",
+        "duplicate_file_finder_request",
+        "duplicate_file_finder_response",
+        "duplicate_file_finder_error",
+        "file_classifier_request",
+        "file_classifier_response",
+        "file_classifier_error"
+      ],
+      "security": "end_to_end_encryption"
+    }
+  },
+  "features": [
+    {
+      "name": "coze_integration",
+      "description": "Coze集成功能",
+      "category": "integration",
+      "dependencies": [],
+      "config": {
+        "api": {
+          "coze": {
+            "base_url": "https://api.coze.com",
+            "web_base_url": "https://www.coze.cn",
+            "token": "",
+            "space_id": ""
+          }
+        }
+      }
+    },
+    {
+      "name": "doubao_integration",
+      "description": "豆包集成功能",
+      "category": "integration",
+      "dependencies": [],
+      "config": {
+        "api": {
+          "doubao": {
+            "base_url": "https://api.doubao.com",
+            "web_base_url": "https://www.doubao.com",
+            "api_key": "",
+            "secret_key": ""
+          }
+        }
+      }
+    },
+    {
+      "name": "deepseek_integration",
+      "description": "DeepSeek集成功能",
+      "category": "integration",
+      "dependencies": [],
+      "config": {
+        "api": {
+          "deepseek": {
+            "base_url": "https://api.deepseek.com",
+            "api_key": ""
+          }
+        }
+      }
+    },
+    {
+      "name": "file_operations",
+      "description": "文件操作功能",
+      "category": "utility",
+      "dependencies": [],
+      "config": {
+        "file_system": {
+          "default_encoding": "utf-8",
+          "buffer_size": 4096
+        }
+      }
+    },
+    {
+      "name": "memory_optimization",
+      "description": "内存优化功能",
+      "category": "optimization",
+      "dependencies": [],
+      "config": {
+        "memory": {
+          "monitor_interval": 60,
+          "cleanup_threshold": 80
+        }
+      }
+    },
+    {
+      "name": "storage_optimization",
+      "description": "存储优化功能",
+      "category": "optimization",
+      "dependencies": [],
+      "config": {
+        "storage": {
+          "monitor_interval": 3600,
+          "cleanup_threshold": 85
+        }
+      }
+    },
+    {
+      "name": "batch_processing",
+      "description": "批量处理功能",
+      "category": "utility",
+      "dependencies": [],
+      "config": {
+        "batch": {
+          "default_batch_size": 100,
+          "max_batch_size": 1000
+        }
+      }
+    },
+    {
+      "name": "config_management",
+      "description": "配置管理功能",
+      "category": "core",
+      "dependencies": [],
+      "config": {
+        "config": {
+          "default_config_file": "config.json",
+          "auto_save": true
+        }
+      }
+    },
+    {
+      "name": "duplicate_file_finder",
+      "description": "重复文件查找功能",
+      "category": "utility",
+      "dependencies": [],
+      "config": {
+        "duplicate_finder": {
+          "hash_algorithm": "md5",
+          "buffer_size": 4096,
+          "exclude": [".git", ".gitignore", "node_modules", "venv", ".env", ".cache"]
+        }
+      }
+    },
+    {
+      "name": "file_classifier",
+      "description": "文件分类功能",
+      "category": "utility",
+      "dependencies": [],
+      "config": {
+        "file_classifier": {
+          "categories": {
+            "documents": [".txt", ".doc", ".docx", ".pdf", ".xls", ".xlsx", ".ppt", ".pptx", ".md", ".rtf"],
+            "images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".tiff", ".svg", ".webp"],
+            "videos": [".mp4", ".avi", ".mov", ".wmv", ".flv", ".mkv"],
+            "audio": [".mp3", ".wav", ".ogg", ".flac", ".aac", ".wma"],
+            "code": [".py", ".js", ".html", ".css", ".java", ".c", ".cpp", ".cs", ".php", ".rb", ".go", ".swift", ".kt"],
+            "archives": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"]
+          }
+        }
+      }
+    },
+    {
+      "name": "universal_call",
+      "description": "通用资源调用",
+      "category": "core",
+      "dependencies": [],
+      "config": {
+        "universal_call": {
+          "timeout": 30,
+          "max_retries": 3
+        }
+      }
+    },
+    {
+      "name": "smart_learning",
+      "description": "智能学习引擎",
+      "category": "core",
+      "dependencies": [],
+      "config": {
+        "smart_learning": {
+          "enabled": true,
+          "learning_rate": 0.1
+        }
+      }
+    },
+    {
+      "name": "mcp_conversion",
+      "description": "MCP转换引擎",
+      "category": "core",
+      "dependencies": [],
+      "config": {
+        "mcp_conversion": {
+          "default_version": "1.0.0",
+          "schema_validation": true
+        }
+      }
+    },
+    {
+      "name": "security_layer",
+      "description": "安全层",
+      "category": "security",
+      "dependencies": [],
+      "config": {
+        "security": {
+          "enable_rate_limit": true,
+          "max_requests_per_minute": 60,
+          "enable_input_validation": true,
+          "enable_output_sanitization": true
+        }
+      }
+    },
+    {
+      "name": "trae_cn_integration",
+      "description": "Trae CN集成",
+      "category": "integration",
+      "dependencies": [],
+      "config": {
+        "trae_cn": {
+          "webhook_url": "http://localhost:3000/webhook",
+          "port": 3000,
+          "status": "configured"
+        }
+      }
+    }
+  ],
+  "security": {
+    "enable_rate_limit": true,
+    "max_requests_per_minute": 60,
+    "enable_input_validation": true,
+    "enable_output_sanitization": true
+  },
+  "entry_points": {
+    "cli": "./cli.js",
+    "mcp": "./mcp-server.js",
+    "web": "./web-server.js",
+    "api": "./api.js"
+  },
+  "mcp_config": {
+    "name": "unified_mcp_tool",
+    "version": "1.0.0",
+    "description": "统一MCP工具集",
+    "tools": [
+      {
+        "name": "coze_integration",
+        "description": "Coze集成工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["call_api", "create_workflow", "manage_plugin", "generate_docs"]
+            },
+            "endpoint": {
+              "type": "string"
+            },
+            "data": {
+              "type": "object"
+            }
+          },
+          "required": ["operation"]
+        }
+      },
+      {
+        "name": "doubao_integration",
+        "description": "豆包集成工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["call_api", "generate_content", "analyze_data"]
+            },
+            "prompt": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            }
+          },
+          "required": ["operation", "prompt"]
+        }
+      },
+      {
+        "name": "deepseek_integration",
+        "description": "DeepSeek集成工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["completion", "chat", "code"]
+            },
+            "prompt": {
+              "type": "string"
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": ["operation", "prompt"]
+        }
+      },
+      {
+        "name": "file_operations",
+        "description": "文件操作工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["read", "write", "delete", "copy"]
+            },
+            "path": {
+              "type": "string"
+            },
+            "content": {
+              "type": "string"
+            },
+            "dest_path": {
+              "type": "string"
+            }
+          },
+          "required": ["operation", "path"]
+        }
+      },
+      {
+        "name": "memory_optimization",
+        "description": "内存优化工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["monitor", "cleanup", "optimize"]
+            },
+            "threshold": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": ["operation"]
+        }
+      },
+      {
+        "name": "storage_optimization",
+        "description": "存储优化工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["monitor", "cleanup", "optimize"]
+            },
+            "threshold": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": ["operation"]
+        }
+      },
+      {
+        "name": "batch_processing",
+        "description": "批量处理工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["process_files", "call_apis", "process_data"]
+            },
+            "items": {
+              "type": "array"
+            },
+            "batch_size": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": ["operation", "items"]
+        }
+      },
+      {
+        "name": "config_management",
+        "description": "配置管理工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": ["get", "set", "reset"]
+            },
+            "path": {
+              "type": "string"
+            },
+            "value": {
+              "type": ["string", "number", "boolean", "object", "array"]
+            }
+          },
+          "required": ["operation"]
+        }
+      },
+      {
+        "name": "duplicate_file_finder",
+        "description": "重复文件查找工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "directory": {
+              "type": "string"
+            },
+            "exclude": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": ["directory"]
+        }
+      },
+      {
+        "name": "file_classifier",
+        "description": "文件分类工具",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "directory": {
+              "type": "string"
+            },
+            "custom_categories": {
+              "type": "object"
+            }
+          },
+          "required": ["directory"]
+        }
+      }
+    ],
+    "resources": [
+      {
+        "name": "coze_api_docs",
+        "type": "api_docs",
+        "url": "https://docs.coze.com"
+      },
+      {
+        "name": "doubao_api_docs",
+        "type": "api_docs",
+        "url": "https://docs.doubao.com"
+      },
+      {
+        "name": "deepseek_api_docs",
+        "type": "api_docs",
+        "url": "https://docs.deepseek.com"
+      }
+    ]
+  },
+  "deployment_scripts": [
+    {
+      "name": "install_npm",
+      "description": "安装npm依赖",
+      "script": "npm install"
+    },
+    {
+      "name": "start_mcp_server",
+      "description": "启动MCP服务器",
+      "script": "node mcp-server.js"
+    },
+    {
+      "name": "start_web_server",
+      "description": "启动Web服务器",
+      "script": "node web-server.js"
+    },
+    {
+      "name": "build_docker",
+      "description": "构建Docker镜像",
+      "script": "docker build -t omnimcp ."
+    },
+    {
+      "name": "run_docker",
+      "description": "运行Docker容器",
+      "script": "docker run -p 3000:3000 omnimcp"
+    }
+  ],
+  "installation_guides": [
+    {
+      "name": "python_install",
+      "description": "Python安装指南",
+      "steps": [
+        "安装Python 3.7+",
+        "安装依赖: pip install asyncio aiohttp psutil",
+        "运行工具: python merged_mcp_tool.py"
+      ]
+    },
+    {
+      "name": "nodejs_install",
+      "description": "Node.js安装指南",
+      "steps": [
+        "安装Node.js 14+",
+        "安装依赖: npm install express axios fs-extra",
+        "运行工具: node mcp-server.js"
+      ]
+    },
+    {
+      "name": "docker_install",
+      "description": "Docker安装指南",
+      "steps": [
+        "安装Docker",
+        "构建镜像: docker build -t omnimcp .",
+        "运行容器: docker run -p 3000:3000 omnimcp"
+      ]
+    }
+  ],
+  "api_docs": {
+    "base_url": "http://localhost:3000",
+    "endpoints": [
+      {
+        "path": "/api/coze-integration",
+        "method": "POST",
+        "description": "Coze集成API",
+        "request_body": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string"
+            },
+            "endpoint": {
+              "type": "string"
+            },
+            "data": {
+              "type": "object"
+            }
+          }
+        },
+        "response": {
+          "type": "object"
+        }
+      },
+      {
+        "path": "/api/doubao-integration",
+        "method": "POST",
+        "description": "豆包集成API",
+        "request_body": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string"
+            },
+            "prompt": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            }
+          }
+        },
+        "response": {
+          "type": "object"
+        }
+      },
+      {
+        "path": "/api/deepseek-integration",
+        "method": "POST",
+        "description": "DeepSeek集成API",
+        "request_body": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string"
+            },
+            "prompt": {
+              "type": "string"
+            },
+            "temperature": {
+              "type": "number"
+            }
+          }
+        },
+        "response": {
+          "type": "object"
+        }
+      },
+      {
+        "path": "/api/file-operations",
+        "method": "POST",
+        "description": "文件操作API",
+        "request_body": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string"
+            },
+            "path": {
+              "type": "string"
+            },
+            "content": {
+              "type": "string"
+            }
+          }
+        },
+        "response": {
+          "type": "object"
+        }
+      },
+      {
+        "path": "/api/duplicate-file-finder",
+        "method": "POST",
+        "description": "重复文件查找API",
+        "request_body": {
+          "type": "object",
+          "properties": {
+            "directory": {
+              "type": "string"
+            },
+            "exclude": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "response": {
+          "type": "object"
+        }
+      },
+      {
+        "path": "/api/file-classifier",
+        "method": "POST",
+        "description": "文件分类API",
+        "request_body": {
+          "type": "object",
+          "properties": {
+            "directory": {
+              "type": "string"
+            }
+          }
+        },
+        "response": {
+          "type": "object"
+        }
+      }
+    ]
+  },
+  "webhook_config": {
+    "url": "http://localhost:3000/webhook",
+    "events": [
+      "tool_executed",
+      "workflow_completed",
+      "error_occurred",
+      "system_started",
+      "system_stopped"
+    ]
+  },
+  "bot_configuration": {
+    "name": "OmniMCP HyperFactory Bot",
+    "description": "OmniMCP HyperFactory Ultimate Monolith",
+    "automation": true,
+    "triggers": [
+      {
+        "type": "webhook",
+        "url": "http://localhost:3000/webhook"
+      },
+      {
+        "type": "schedule",
+        "cron": "0 * * * *"
+      }
+    ]
+  },
+  "automation_flows": [
+    {
+      "name": "Full Workflow",
+      "description": "执行完整的先调用后转换工作流",
+      "trigger": "manual",
+      "steps": ["call_resources", "learn_analyze", "convert_to_mcp", "integrate_unified", "package_deploy"]
+    },
+    {
+      "name": "Call Resources",
+      "description": "仅调用资源",
+      "trigger": "manual",
+      "steps": ["call_resources"]
+    },
+    {
+      "name": "Convert to MCP",
+      "description": "转换为MCP工具",
+      "trigger": "manual",
+      "steps": ["call_resources", "learn_analyze", "convert_to_mcp"]
+    }
+  ],
+  "optimization_options": {
+    "memory_optimization": {
+      "enabled": true,
+      "interval": 60
+    },
+    "storage_optimization": {
+      "enabled": true,
+      "interval": 3600
+    },
+    "cache_management": {
+      "enabled": true,
+      "max_cache_size": 104857600
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "handlers": [
+      {
+        "type": "stream",
+        "stream": "stdout"
+      },
+      {
+        "type": "file",
+        "filename": "omnimcp.log"
+      }
+    ]
+  },
+  "monitoring": {
+    "enabled": true,
+    "metrics": [
+      "cpu_usage",
+      "memory_usage",
+      "disk_usage",
+      "network_io",
+      "request_count",
+      "error_count",
+      "response_time"
+    ],
+    "interval": 60
+  },
+  "error_handling": {
+    "enable_retry": true,
+    "max_retries": 3,
+    "retry_delay": 1000,
+    "enable_fallback": true,
+    "fallback_strategy": "default"
+  },
+  "compatibility": {
+    "python": {
+      "min_version": "3.7",
+      "max_version": "3.13"
+    },
+    "nodejs": {
+      "min_version": "14",
+      "max_version": "22"
+    },
+    "os": ["Windows 10+", "macOS 10.15+", "Linux (Ubuntu 18.04+)"]
+  },
+  "update_check": {
+    "enabled": true,
+    "interval": 86400,
+    "update_url": "https://api.omnimcp.com/update"
+  }
+}

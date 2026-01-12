@@ -1,0 +1,182 @@
+{
+  "version": "5.0.0",
+  "name": "unified-mcp-tool",
+  "description": "完整整合的MCP工具集，包含所有功能模块",
+  "category": "comprehensive",
+  "security_config": {
+    "content_filtering": true,
+    "sensitive_data_detection": true,
+    "malicious_code_scanning": true,
+    "url_safety_check": true,
+    "rate_limiting": 60
+  },
+  "tools": [
+    {
+      "name": "coze_integration",
+      "description": "Coze API集成和工作流管理",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["call_api", "create_workflow", "manage_plugin", "generate_docs"]
+          },
+          "endpoint": {
+            "type": "string"
+          },
+          "data": {
+            "type": "object"
+          }
+        },
+        "required": ["operation"]
+      }
+    },
+    {
+      "name": "doubao_integration",
+      "description": "豆包API集成",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["call_api", "generate_content", "analyze_data"]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          }
+        },
+        "required": ["operation", "prompt"]
+      }
+    },
+    {
+      "name": "deepseek_integration",
+      "description": "DeepSeek API集成",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["completion", "chat", "code_generation"]
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "temperature": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": ["operation", "prompt"]
+      }
+    },
+    {
+      "name": "file_operations",
+      "description": "文件操作功能",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["read", "write", "copy", "move", "delete", "list", "merge", "find_duplicates"]
+          },
+          "path": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": ["operation", "path"]
+      }
+    },
+    {
+      "name": "memory_optimization",
+      "description": "内存优化工具",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["analyze", "optimize", "monitor"]
+          },
+          "target": {
+            "type": "string"
+          }
+        },
+        "required": ["operation"]
+      }
+    },
+    {
+      "name": "storage_optimization",
+      "description": "存储优化工具",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["analyze", "clean", "compress"]
+          },
+          "directory": {
+            "type": "string"
+          }
+        },
+        "required": ["operation", "directory"]
+      }
+    },
+    {
+      "name": "batch_processing",
+      "description": "批量处理工具",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["merge", "convert", "filter"]
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "output_path": {
+            "type": "string"
+          }
+        },
+        "required": ["operation", "files"]
+      }
+    },
+    {
+      "name": "config_management",
+      "description": "配置管理工具",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["read", "write", "validate", "merge"]
+          },
+          "config_path": {
+            "type": "string"
+          },
+          "config_data": {
+            "type": "object"
+          }
+        },
+        "required": ["operation", "config_path"]
+      }
+    }
+  ]
+}

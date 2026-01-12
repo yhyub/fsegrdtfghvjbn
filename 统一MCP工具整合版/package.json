@@ -1,0 +1,44 @@
+{
+  "name": "unified-mcp-tool",
+  "version": "1.0.0",
+  "description": "统一MCP工具整合版 - 整合所有MCP工具功能",
+  "main": "core/mcp_server.js",
+  "scripts": {
+    "start": "node core/mcp_server.js",
+    "start:python": "python core/mcp_server.py",
+    "start:all": "echo \"Starting all services...\" && npm run start:python & npm run start",
+    "install:minimal": "npm install @modelcontextprotocol/sdk dotenv",
+    "install:full": "npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "automation",
+    "browser",
+    "coze",
+    "deepseek",
+    "integrated"
+  ],
+  "author": "Unified MCP Tool Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "dotenv": "^16.4.0",
+    "axios": "^1.6.0",
+    "express": "^4.18.0"
+  },
+  "optionalDependencies": {
+    "fs-extra": "^11.2.0",
+    "puppeteer": "^23.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "cheerio": "^1.0.0",
+    "archiver": "^7.0.0",
+    "unzipper": "^0.12.3",
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

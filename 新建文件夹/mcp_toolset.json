@@ -1,0 +1,236 @@
+{
+  "version": "1.0.0",
+  "name": "comprehensive-mcp-toolset",
+  "description": "A comprehensive MCP toolset with various functionalities",
+  "tools": [
+    {
+      "name": "file_operations",
+      "description": "Perform various file operations",
+      "category": "file_system",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["read", "write", "copy", "move", "delete", "list"],
+            "description": "Type of file operation to perform"
+          },
+          "source_path": {
+            "type": "string",
+            "description": "Source file/directory path"
+          },
+          "destination_path": {
+            "type": "string",
+            "description": "Destination file/directory path (required for copy, move, write operations)"
+          },
+          "content": {
+            "type": "string",
+            "description": "Content to write to file (required for write operation)"
+          }
+        },
+        "required": ["operation", "source_path"]
+      },
+      "handler": "file_operations_handler"
+    },
+    {
+      "name": "archive_operations",
+      "description": "Perform archive operations like compress and decompress",
+      "category": "file_system",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["compress", "decompress"],
+            "description": "Type of archive operation to perform"
+          },
+          "source_path": {
+            "type": "string",
+            "description": "Source file/directory path"
+          },
+          "destination_path": {
+            "type": "string",
+            "description": "Destination file/directory path"
+          },
+          "format": {
+            "type": "string",
+            "enum": ["zip", "7z", "tar", "gz"],
+            "description": "Archive format to use"
+          }
+        },
+        "required": ["operation", "source_path", "destination_path", "format"]
+      },
+      "handler": "archive_operations_handler"
+    },
+    {
+      "name": "data_conversion",
+      "description": "Convert data between different formats",
+      "category": "data_processing",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "input_format": {
+            "type": "string",
+            "enum": ["json", "xml", "csv", "yaml", "txt"],
+            "description": "Input data format"
+          },
+          "output_format": {
+            "type": "string",
+            "enum": ["json", "xml", "csv", "yaml", "txt"],
+            "description": "Output data format"
+          },
+          "input_data": {
+            "type": "string",
+            "description": "Data to convert"
+          }
+        },
+        "required": ["input_format", "output_format", "input_data"]
+      },
+      "handler": "data_conversion_handler"
+    },
+    {
+      "name": "text_processing",
+      "description": "Perform various text processing operations",
+      "category": "data_processing",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["split", "join", "replace", "search", "extract", "uppercase", "lowercase", "trim"],
+            "description": "Type of text operation to perform"
+          },
+          "text": {
+            "type": "string",
+            "description": "Text to process"
+          },
+          "delimiter": {
+            "type": "string",
+            "description": "Delimiter for split/join operations"
+          },
+          "search_pattern": {
+            "type": "string",
+            "description": "Search pattern for search/extract operations"
+          },
+          "replacement": {
+            "type": "string",
+            "description": "Replacement text for replace operations"
+          }
+        },
+        "required": ["operation", "text"]
+      },
+      "handler": "text_processing_handler"
+    },
+    {
+      "name": "system_information",
+      "description": "Get system information",
+      "category": "system",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "information_type": {
+            "type": "string",
+            "enum": ["cpu", "memory", "disk", "network", "os", "processes"],
+            "description": "Type of system information to retrieve"
+          }
+        },
+        "required": ["information_type"]
+      },
+      "handler": "system_information_handler"
+    },
+    {
+      "name": "http_request",
+      "description": "Make HTTP requests",
+      "category": "network",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": ["GET", "POST", "PUT", "DELETE", "PATCH"],
+            "description": "HTTP method to use"
+          },
+          "url": {
+            "type": "string",
+            "description": "URL to request"
+          },
+          "headers": {
+            "type": "object",
+            "description": "HTTP headers to include"
+          },
+          "body": {
+            "type": "string",
+            "description": "Request body"
+          }
+        },
+        "required": ["method", "url"]
+      },
+      "handler": "http_request_handler"
+    },
+    {
+      "name": "json_operations",
+      "description": "Perform JSON operations",
+      "category": "data_processing",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["parse", "stringify", "get", "set", "delete", "merge"],
+            "description": "Type of JSON operation to perform"
+          },
+          "json_data": {
+            "type": "string",
+            "description": "JSON data as string"
+          },
+          "path": {
+            "type": "string",
+            "description": "JSON path for get/set/delete operations"
+          },
+          "value": {
+            "type": "any",
+            "description": "Value for set/merge operations"
+          }
+        },
+        "required": ["operation", "json_data"]
+      },
+      "handler": "json_operations_handler"
+    },
+    {
+      "name": "math_operations",
+      "description": "Perform various mathematical operations",
+      "category": "utilities",
+      "version": "1.0.0",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": ["add", "subtract", "multiply", "divide", "power", "sqrt", "abs", "round", "floor", "ceil"],
+            "description": "Type of mathematical operation to perform"
+          },
+          "numbers": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "description": "Numbers to perform operation on"
+          },
+          "precision": {
+            "type": "integer",
+            "description": "Precision for rounding operations"
+          }
+        },
+        "required": ["operation", "numbers"]
+      },
+      "handler": "math_operations_handler"
+    }
+  ]
+}

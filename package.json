@@ -1,0 +1,23 @@
+{
+  "name": "simple-mcp-tool",
+  "version": "1.0.0",
+  "description": "一个简单的MCP工具，用于测试运行环境",
+  "main": "simple-mcp.js",
+  "type": "module",
+  "scripts": {
+    "test": "node simple-mcp.js",
+    "start": "node simple-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "test",
+    "simple"
+  ],
+  "author": "Unified MCP Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "axios": "^1.6.0",
+    "node-fetch": "^3.3.0"
+  }
+}

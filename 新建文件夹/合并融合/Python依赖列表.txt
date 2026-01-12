@@ -1,0 +1,6 @@
+
+=== 文件分割线: C:\Users\Administrator\Desktop\fsegrdtfghvjbn\需要完美合并融合的俺是其他位置移动的\requirements.txt ===
+
+=== 文件分割线: C:\Users\Administrator\Desktop\fsegrdtfghvjbn\需要完美合并融合的俺是其他位置移动的\MCP_Tools\Coze_API_Docs_MCP\requirements.txt ===
+# Coze API 文档 MCP 工具依赖
+# 本工具采用纯 Python 实现，无外部依赖

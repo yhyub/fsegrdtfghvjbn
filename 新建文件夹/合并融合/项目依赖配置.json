@@ -1,0 +1,309 @@
+{
+  "name": "@types/yauzl",
+  "version": "2.10.3",
+  "description": "TypeScript definitions for yauzl",
+  "main": "",
+  "type": "commonjs",
+  "bin": {
+    "node-which": "./bin/node-which"
+  },
+  "scripts": {},
+  "keywords": [
+    "wrap",
+    "break",
+    "wordwrap",
+    "wordbreak",
+    "linewrap",
+    "ansi",
+    "styles",
+    "color",
+    "colour",
+    "colors",
+    "terminal",
+    "console",
+    "cli",
+    "string",
+    "tty",
+    "escape",
+    "formatting",
+    "rgb",
+    "256",
+    "shell",
+    "xterm",
+    "log",
+    "logging",
+    "command-line",
+    "text"
+  ],
+  "author": {
+    "name": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "*"
+  },
+  "devDependencies": {
+    "ava": "^2.1.0",
+    "chalk": "^4.0.0",
+    "coveralls": "^3.0.3",
+    "has-ansi": "^4.0.0",
+    "nyc": "^15.0.1",
+    "xo": "^0.29.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+    "directory": "types/yauzl"
+  },
+  "engines": {
+    "node": ">=10"
+  },
+  "mcp": {
+    "entrypoint": "super_mcp_unified.py",
+    "env": [
+      "CALL_API_KEY",
+      "CONVERT_SECRET",
+      "ALLOWED_SOURCES",
+      "OUTPUT_PATH"
+    ]
+  },
+  "files": [
+    "index.js"
+  ],
+  "browser": "browser.js",
+  "bugs": "https://github.com/mathiasbynens/emoji-regex/issues",
+  "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/yauzl",
+  "funding": "https://github.com/chalk/wrap-ansi?sponsor=1",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./index.d.ts",
+        "default": "./index.mjs"
+      },
+      "require": {
+        "types": "./index.d.ts",
+        "default": "./index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "index.d.ts",
+  "sideEffects": false,
+  "verb": {
+    "run": true,
+    "toc": false,
+    "layout": "default",
+    "tasks": [
+      "readme"
+    ],
+    "plugins": [
+      "gulp-format-md"
+    ],
+    "related": {
+      "list": [
+        "arr-flatten",
+        "for-own",
+        "collection-map"
+      ]
+    },
+    "reflinks": [
+      "verb"
+    ],
+    "lint": {
+      "reflinks": true
+    }
+  },
+  "testling": {
+    "files": "test/*.js",
+    "browsers": [
+      "ie/8..latest",
+      "firefox/20..latest",
+      "firefox/nightly",
+      "chrome/25..latest",
+      "chrome/canary",
+      "opera/12..latest",
+      "opera/next",
+      "safari/5.1..latest",
+      "ipad/6.0..latest",
+      "iphone/6.0..latest",
+      "android-browser/4.2..latest"
+    ]
+  },
+  "typings": "source-map",
+  "readmeFilename": "README.md",
+  "webpack": "./js/release/bluebird.js",
+  "publishConfig": {
+    "tag": "legacy-v5"
+  },
+  "contributors": [
+    {
+      "name": "Florian Keller",
+      "githubUsername": "ffflorian",
+      "url": "https://github.com/ffflorian"
+    }
+  ],
+  "jspm": {
+    "map": {
+      "./index.js": {
+        "node": "@node/buffer"
+      }
+    }
+  },
+  "standard": {
+    "ignore": [
+      "test/node/**/*.js",
+      "test/common.js",
+      "test/_polyfill.js",
+      "perf/**/*.js"
+    ],
+    "globals": [
+      "SharedArrayBuffer"
+    ]
+  },
+  "licenses": [
+    {
+      "type": "MIT",
+      "url": "https://github.com/brianloveswords/buffer-crc32/raw/master/LICENSE"
+    }
+  ],
+  "optionalDependencies": {},
+  "xo": {
+    "rules": {
+      "operator-linebreak": [
+        0
+      ]
+    }
+  },
+  "directories": {
+    "test": "test"
+  },
+  "typesVersions": {
+    "*": {
+      "*": [
+        "types/index.d.ts"
+      ]
+    }
+  },
+  "config": {
+    "blanket": {
+      "pattern": "crc32.js"
+    }
+  },
+  "maintainers": [
+    {
+      "name": "Yusuke Suzuki",
+      "email": "utatane.tea@gmail.com",
+      "web": "http://github.com/Constellation"
+    }
+  ],
+  "module": "./index.mjs",
+  "modes": {
+    "sync": "src/sync.js",
+    "default": "src/async.js"
+  },
+  "eslintConfig": {
+    "extends": "eslint:recommended",
+    "env": {
+      "node": true,
+      "es6": true
+    }
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*.js": [
+      "npm run lint",
+      "prettier --single-quote --write",
+      "git add"
+    ]
+  },
+  "verbiage": {
+    "related": {
+      "list": [
+        "defaults-deep",
+        "extend-shallow",
+        "assign-deep",
+        "mixin-deep",
+        "merge-deep",
+        "isobject",
+        "is-plain-object",
+        "for-own",
+        "for-in"
+      ]
+    }
+  },
+  "tap": {
+    "nyc-arg": [
+      "--include=index.js"
+    ],
+    "node-arg": [
+      "--expose-gc",
+      "--require",
+      "ts-node/register"
+    ],
+    "ts": false
+  },
+  "jsnext:main": "dist/mitt.mjs",
+  "umd:main": "dist/mitt.umd.js",
+  "source": "src/index.ts",
+  "authors": [
+    "Jason Miller <jason@developit.ca>"
+  ],
+  "mocha": {
+    "extension": [
+      "ts"
+    ],
+    "require": [
+      "ts-node/register",
+      "esm"
+    ],
+    "spec": [
+      "test/*_test.ts"
+    ]
+  },
+  "prettier": {
+    "semi": false,
+    "printWidth": 70,
+    "tabWidth": 2,
+    "useTabs": false,
+    "singleQuote": true,
+    "jsxSingleQuote": false,
+    "bracketSameLine": true,
+    "arrowParens": "avoid",
+    "endOfLine": "lf"
+  },
+  "url": "http://github.com/broofa/node-int64",
+  "lib": ".",
+  "peerDependencies": {},
+  "peerDependenciesMeta": {
+    "puppeteer-extra": {
+      "optional": true
+    },
+    "playwright-extra": {
+      "optional": true
+    }
+  },
+  "gitHead": "2f4a357f233b35a7a20f16ce007f5ef3f62765b9",
+  "imports": {
+    "fs": {
+      "bare": "bare-fs",
+      "default": "fs"
+    },
+    "path": {
+      "bare": "bare-path",
+      "default": "path"
+    }
+  },
+  "size-limit": [
+    {
+      "path": "./index.js"
+    }
+  ],
+  "typesPublisherContentHash": "4fb24c28ac8c0fdb7539555e955c273a2a4a433e99938ed73d9e7df3a9e1e2a7",
+  "typeScriptVersion": "4.5"
+}
